@@ -47,15 +47,17 @@ Confirm the project, script, voice route, deadline, and cost ceiling. Choose the
 
 ## 5. Store The Production Package
 
-- Audio made for a video stays with the video assignment in Z1VC-Video-Creation-Files (Z-Operations shared drive). The z-files-folders skill picks the folder and name.
-- Do not save the only retained copy in a personal My Drive, a provider account, a chat thread, or a temporary VPS folder. Do not create a new top-level creation area for audio.
-- Save assignment audio in the assignment folder's `Audio/`. Put the approved full narration in `Master/`, exact scene extracts in `Scenes/`, and useful source or pronunciation references in `References/`.
-- Save reusable character voices under the venture's shared-assets folder in Z1VC, for example `Z1VC-Core-Ventures-Video-Creation/ZCLV-LightningIM/ZCLV-Shared-Assets/<Voice-Name>-Brand-Voice/`. The voice folder can hold the approved voice package, reference recordings, voice settings, sample scripts, provider references, and relevant production records.
-- Keep consent, licensing and financial originals with the appropriate business records, and link them from the voice package. Do not copy them into the voice folder.
-- Standalone audio that is not part of a video (a podcast, a training recording, a client audio deliverable) is filed by its business purpose with that work.
-- Save the audio manifest, provider job reference, cost, settings, filenames, hashes when required, approval status, and Drive links in the assignment's `Assignment Records` folder.
-- Local agent or VPS storage is temporary working space. After listening and technical checks, upload the retained files to the assignment or shared-assets folder and verify them there before reporting completion.
-- If the owner or assignment folder does not exist, create it when ordinary folder creation is authorized. Stop if the correct venture, permissions, or destination is unclear.
+- Audio made for a video stays with the video assignment in Z1VC-Video-Creation-Files (Z-Operations shared drive). The z-files-folders skill picks the destination, folder names and file names. This skill only decides which files to save and when. Hand it: the owner, the video assignment folder, each file's purpose (source, working, review, approved or record), and the voice used.
+- Do not save the only retained copy in a personal My Drive, a provider account, a chat thread or a temporary VPS folder. Do not create a new top-level creation area for audio.
+- What to save and when:
+  - Before video assembly: the approved dry master and exact scene extracts (working material, under Working-Files/Audio in the video assignment).
+  - Useful source or pronunciation references (source material).
+  - Reusable character voices: the approved voice package under the owner's shared-assets folder in Z1VC, for example Z1VC-Core-Ventures-Video-Creation/ZCLV-LightningIM/ZCLV-Shared-Assets/<Voice-Name>-Brand-Voice/. The voice folder can hold the approved package, reference recordings, settings, sample scripts and provider references.
+  - Production records, meaning the manifest, job reference, cost, settings, filenames, hashes, approval status and links (record material, in the assignment's Assignment-Records).
+- Consent, licensing and financial originals stay with the business records; link them from the voice package.
+- Standalone audio that is not part of a video (a podcast, a training recording, a client audio deliverable) is filed by its business purpose with that work through z-files-folders, not in Z1VC.
+- Local agent or VPS storage is temporary working space. After listening and technical checks, save retained files through z-files-folders and verify them there before reporting completion.
+- Stop if the owner, permissions or destination are unclear.
 
 ## 6. Create Derivatives From The Master
 

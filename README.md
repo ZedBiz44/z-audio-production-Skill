@@ -30,6 +30,9 @@ This lean repository has no local build or validator. Before release, check that
 
 ## Safety and Approval Boundaries
 
+- Filing: every save goes through the z-files-folders skill, which decides destination, folder names, filenames and duplicates.
+- Keep provider API keys and secrets out of prompts, chat, Drive packages and logs. New spending needs approval.
+
 Respect rights, consent, brand constraints, and the approved scope. Do not use protected voices, music, or source material without authorization, and do not release a deliverable until it meets the agreed brief.
 
 ## Status and Contributions
