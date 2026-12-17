@@ -34,9 +34,9 @@ The video skill owns:
 - A visual revision must not trigger audio regeneration unless the script or approved performance changes.
 - An audio revision marks affected avatar clips, timing files, captions, and video proofs as stale.
 - The video skill may request a new audio version, but it must not silently edit or replace the approved master.
-- The permanent handoff location is the **Video-Creation** Google Shared Drive: https://drive.google.com/drive/folders/0AAlVr-SRjSeQUk9PVA.
-- Store the package under `Ventures/<Venture>/Projects/<YYYY-MM-DD>-<Project-Name>/`. Audio owns `Audio/` and its audio records; video owns `Visuals/`, `Assembly/`, `Proofs/`, and `Final/`. Both workflows may use `Records/`.
-- A provider URL, conversation attachment, or temporary VPS path is not permanent storage. Verify the retained files in the Shared Drive before handoff.
+- The permanent handoff location is the assignment folder in Z1VC-Video-Creation-Files (Z-Operations shared drive). The z-files-folders skill picks the folder and name.
+- Store the package in the assignment folder under `Z1VC-<Category>-Video-Creation/<Owner folder>/<Owner>-Assignments/<YYYY-MM-DD>-<Project-Name>/`. Audio owns `Audio/`; video owns `Visuals/`, `Assembly/`, `Proofs/`, and `Final/`. Production records go in `Assignment Records/`.
+- A provider URL, conversation attachment, or temporary VPS path is not permanent storage. Verify the retained files in the assignment folder before handoff.
 
 ## Minimum Handoff Manifest Fields
 
