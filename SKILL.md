@@ -52,7 +52,7 @@ Confirm the project, script, voice route, deadline, and cost ceiling. Choose the
 - What to save and when:
   - Before video assembly: the approved dry master and exact scene extracts (working material, under Working-Files/Audio in the video assignment).
   - Useful source or pronunciation references (source material).
-  - Reusable character voices: the approved voice package under the owner's shared-assets folder in Z1VC, for example Z1VC-Core-Ventures-Video-Creation/ZCLV-LightningIM/ZCLV-Shared-Assets/<Voice-Name>-Brand-Voice/. The voice folder can hold the approved package, reference recordings, settings, sample scripts and provider references.
+  - Reusable character voices: the approved voice package under the owner's shared-assets folder in Z1VC, for example Z1VC-Core-Ventures-Video-Creation/ZCLV-LightningIM-Video/ZCLV-Shared-Assets/<Voice-Name>-Brand-Voice/. The voice folder can hold the approved package, reference recordings, settings, sample scripts and provider references.
   - Production records, meaning the manifest, job reference, cost, settings, filenames, hashes, approval status and links (record material, in the assignment's Assignment-Records).
 - Consent, licensing and financial originals stay with the business records; link them from the voice package.
 - Standalone audio that is not part of a video (a podcast, a training recording, a client audio deliverable) is filed by its business purpose with that work through z-files-folders, not in Z1VC.
